@@ -26,6 +26,9 @@
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 
 ### 🚀 Featured projects
@@ -34,6 +37,7 @@
 |---|---|
 | [**order-processing-microservices**](https://github.com/Hammad4477/order-processing-microservices) | Event-driven Spring Boot microservices talking over **Kafka**: idempotent consumers, row locking against overselling, dead letter topics, API gateway, database per service, Docker Compose |
 | [**shipment-tracking-api**](https://github.com/Hammad4477/shipment-tracking-api) | Secure REST API with **Spring Security + JWT**, role-based access, a shipment state machine, **Spring AOP** audit logging, Testcontainers integration tests and a 96% coverage gate |
+| [**leave-management-api**](https://github.com/Hammad4477/leave-management-api) | HR leave system in **C# / ASP.NET Core 10** with **Entity Framework Core** and **SQL Server**: JWT roles, approval workflow, working-day and balance rules, EF migrations, xUnit integration tests |
 | [**taskflow**](https://github.com/Hammad4477/taskflow) | Full-stack Kanban board: Spring Boot API + **React/TypeScript** UI with drag and drop, Docker images, **Kubernetes** manifests (probes, HPA) and an AWS deployment guide |
 
 ### 📈 GitHub stats
