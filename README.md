@@ -40,7 +40,3 @@
 | [**leave-management-api**](https://github.com/Hammad4477/leave-management-api) | HR leave system in **C# / ASP.NET Core 10** with **Entity Framework Core** and **SQL Server**: JWT roles, approval workflow, working-day and balance rules, EF migrations, xUnit integration tests |
 | [**taskflow**](https://github.com/Hammad4477/taskflow) | Full-stack Kanban board: Spring Boot API + **React/TypeScript** UI with drag and drop, Docker images, **Kubernetes** manifests (probes, HPA) and an AWS deployment guide |
 
-### 📈 GitHub stats
-
-![Hammad's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hammad4477&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hammad4477&layout=compact&hide_border=true)
